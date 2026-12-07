@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12217.157 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasteManagement", "WasteManagement\WasteManagement.csproj", "{8B141DE3-84C0-481B-966D-0DBC147813FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WasteManagement.Tests", "WasteManagement.Tests\WasteManagement.Tests.csproj", "{5F3F2027-0882-4616-8032-C6A34C1D038C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B141DE3-84C0-481B-966D-0DBC147813FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B141DE3-84C0-481B-966D-0DBC147813FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B141DE3-84C0-481B-966D-0DBC147813FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B141DE3-84C0-481B-966D-0DBC147813FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F3F2027-0882-4616-8032-C6A34C1D038C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F3F2027-0882-4616-8032-C6A34C1D038C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F3F2027-0882-4616-8032-C6A34C1D038C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F3F2027-0882-4616-8032-C6A34C1D038C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D97642B-89FC-45D6-85B5-3B7E74A02F9A}
+	EndGlobalSection
+EndGlobal
