@@ -62,7 +62,24 @@ namespace WasteManagement.Tests
             Assert.IsFalse(_center.AddDelivery(delivery2));
         }
 
+        [TestMethod]
+        public void HeaviestDelivery_NoDeliveries_ReturnsNull()
+        {
+            Assert.IsNull(_center.HeaviestDelivery());
+        }
 
+        [TestMethod]
+        public void HeaviestDelivery_WithDeliveries_ReturnsHeaviest()
+        {
+            WasteDelivery delivery1 = new WasteDelivery("H-001", WasteType.Paper, 50);
+            WasteDelivery delivery2 = new WasteDelivery("H-001", WasteType.Glass, 100);
+            WasteDelivery delivery3 = new WasteDelivery("H-001", WasteType.Electronic, 150);
 
+            _center.AddDelivery(delivery1);
+            _center.AddDelivery(delivery2);
+            _center.AddDelivery(delivery3);
+
+            Assert.AreEqual(delivery3, _center.HeaviestDelivery());
+        }
     }
 }
