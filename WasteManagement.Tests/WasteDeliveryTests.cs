@@ -62,6 +62,26 @@
             Assert.AreEqual(300, delivery.CalculateFee());
         }
 
+        //sajat 6.feladat
+
+
+
+        [TestMethod]
+        public void CalculateFee_ExactlyAboveFreeLimit_ReturnsFeeForExtraKg()
+        {
+            WasteDelivery delivery = new WasteDelivery("H-001", WasteType.Glass, 51);
+            Assert.AreEqual(25, delivery.CalculateFee());
+        }
+
+
+
+        [TestMethod]
+        public void CalculateFee_ElectronicAboveFreeLimit_ReturnsZero()
+        {
+            WasteDelivery delivery = new WasteDelivery("H-001", WasteType.Electronic, 56);
+            Assert.AreEqual(0, delivery.CalculateFee());
+        }
+
 
     }
 }
